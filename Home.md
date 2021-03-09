@@ -1,4 +1,6 @@
 # Indice
+* CV
+* Equipo y hardware
 # CV
 # Equipo y Hardware
 
