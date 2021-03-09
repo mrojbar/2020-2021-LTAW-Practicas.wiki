@@ -30,5 +30,6 @@
 
 <a name="LI"></a>
 ## Licencia
-### * **Licencia Libre CC-By-SA**
+### **Licencia Libre CC-By-SA**
+![licencia](https://github.com/mrojbar/2020-2021-LTAW-Practicas/blob/main/P0/wiki/CC_BY-SA_3.0.png?raw=true)
 
