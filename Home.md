@@ -1,1 +1,3 @@
-Welcome to the 2020-2021-LTAW-Practicas wiki!
+# Welcome to the 2020-2021-LTAW-Practicas wiki!
+## Header 2
+Indice
