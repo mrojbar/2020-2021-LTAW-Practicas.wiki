@@ -1,3 +1,6 @@
-# Welcome to the 2020-2021-LTAW-Practicas wiki!
-## Header 2
-Indice
+# Indice
+# CV
+# Equipo y Hardware
+
+
+![logo](https://github.com/mrojbar/2020-2021-LTAW-Practicas/blob/main/P0/wiki/urjclogo.jpg?raw=true)
