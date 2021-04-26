@@ -21,8 +21,7 @@
 
 |    Tipo     | Componente |
 |---------|-------|
-|  System Model: |   _Gigabyte Technology_ B250M-DS3H
-   |
+|  System Model: |   _Gigabyte Technology_ B250M-DS3H |
 |  Processor: |   _Intel(R)_ Core(TM) i5-7500 CPU @ 3.40GHz (4 CPUs), ~3.4GHz   |
 |  Memory: |   16384MB RAM   |
 |  Card name: |   _NVIDIA GeForce_ GTX 1060 6GB   |
