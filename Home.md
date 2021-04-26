@@ -12,16 +12,20 @@
 * Estudiando Ingenieria en Sistemas Audiovisuales y Multimedia.
 * Nivel de inglés alto.
 ### Aficiones
-* Diseño Gráfico e Ilustración
-* Ciclismo de Montaña y Montañismo
+1. Diseño Gráfico e Ilustración
+2. Ciclismo de Montaña y Montañismo
+3. Musica y Cine
 
 <a name="EH"></a>
 ## Equipo y Hardware
-1. System Manufacturer: _Gigabyte Technology_ Co., Ltd.
-2. System Model: B250M-DS3H
-3. Processor: _Intel(R)_ Core(TM) i5-7500 CPU @ 3.40GHz (4 CPUs), ~3.4GHz
-4. Memory: 16384MB RAM
-5. Card name: _NVIDIA GeForce_ GTX 1060 6GB
+
+|    Tipo     | Componente |
+|---------|-------|
+|  System Model: |   _Gigabyte Technology_ B250M-DS3H
+   |
+|  Processor: |   _Intel(R)_ Core(TM) i5-7500 CPU @ 3.40GHz (4 CPUs), ~3.4GHz   |
+|  Memory: |   16384MB RAM   |
+|  Card name: |   _NVIDIA GeForce_ GTX 1060 6GB   |
 
 <a name="EN"></a>
 ## Enlaces
