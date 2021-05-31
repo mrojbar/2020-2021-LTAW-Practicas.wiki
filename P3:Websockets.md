@@ -1,4 +1,4 @@
-* [Archivos Práctica 1](https://github.com/mrojbar/2020-2021-LTAW-Practicas/tree/main/P1)
+* [Archivos Práctica 3](https://github.com/mrojbar/2020-2021-LTAW-Practicas/tree/main/P3)
 
 # Indice
 * [Manual de usuario](#MU)
