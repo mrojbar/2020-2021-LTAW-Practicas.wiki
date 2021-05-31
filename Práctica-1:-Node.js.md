@@ -15,6 +15,6 @@ La página principal contiene información sobre la tienda. Para ir a la página
 <a name="DT"></a>
 ## Documentación técnica.
 
-La práctica consta de 
+La práctica consta de un servidor Node.js contenido en el fichero `tienda.js` que atiende las peticiones de los clientes de forma asíncrona mediante los módulos http, fs y url
 
 
