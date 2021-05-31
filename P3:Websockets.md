@@ -7,7 +7,7 @@
 <a name="MU"></a>
 ## Manual de usuario.
 1. Descargar los archivos de la carpeta P3.
-2. Ir a la carpeta descargada y ejecutar el comando `npm install` en la consola, o instalar manualmente los módulos `colors` `express` `socket.io` y `websocket` con `npm i "modulo"`.
+2. Ir a la carpeta descargada y ejecutar el comando `npm install` en la consola, o instalar manualmente los módulos `colors` `express` `socket.io` y `websockets` con `npm i "modulo"`.
 3. Ejecutar el comando `node chat_server.js`
 4. Dirigirse a la url: `localhost:9000` en un navegador.
 5. Pinchar en el enlace de Chat.
