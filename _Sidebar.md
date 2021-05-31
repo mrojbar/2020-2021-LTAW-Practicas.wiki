@@ -1,5 +1,5 @@
 * [Pagina principal](https://github.com/mrojbar/2020-2021-LTAW-Practicas/wiki)
-* [Practica 0](https://github.com/mrojbar/2020-2021-LTAW-Practicas/tree/main/P0)
+* [Practica 0](https://github.com/mrojbar/2020-2021-LTAW-Practicas/tree/main/P0/README.md)
 * [Practica 1](https://github.com/mrojbar/2020-2021-LTAW-Practicas/tree/main/P1)
 * [Practica 2](https://github.com/mrojbar/2020-2021-LTAW-Practicas/tree/main/P2)
 * [Practica 3](https://github.com/mrojbar/2020-2021-LTAW-Practicas/tree/main/P3)
