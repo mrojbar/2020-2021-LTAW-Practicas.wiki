@@ -29,11 +29,14 @@ A modo de puerta trasera se puede acceder directamente a un JSON generado al vue
 
 El back end consta de un servidor Node.js contenido en el fichero `tienda.js` que atiende las peticiones de los clientes de forma asíncrona mediante los módulos http, fs y url y permanece a la escucha, como en la práctica 1, pero con funcionalidades adicionales:
 
-Para la gestión persistente de los datos se utiliza en el lado del servidor un fichero tienda.json con los datos de los Clientes, los Productos, y los Pedidos. El fichero json se carga en el inicio y se convierte a un objeto javascript.
+Para la gestión persistente de los datos se utiliza en el lado del servidor un fichero tienda.json con los datos de los Clientes, los Productos, y los Pedidos. El fichero json se carga en el inicio como un objeto javascript para su posterior lectura y modificación.
 
 Cada página html de la tienda se carga como una constante para permitir ser devuelta con contenidos generados "al vuelo".
 
-Una vez el servidor se pone a la escucha se atiende a dos tipos de petición según el recurso. Si el recurso es un directorio
+Una vez el servidor se pone a la escucha se atiende a dos tipos de petición según el recurso. 
+* Si el recurso es un directorio, dependiendo de la petición, se devolverá un archivo constante html con campos modificados o un JSON.
+* Si el recurso es un archivo con extensión, se buscará el archivo en la carpeta principal.
+* Si el recurso pedido no se encuentra se devolverá una página 404 en html desde la que se puede volver a la página principal.
 
 ### Front end.
 
