@@ -29,10 +29,12 @@ El usuario puede usar los siguientes comandos para recibir únicamente él los m
 
 ### Back end.
 
-El back end consta de un servidor asíncrono que atiende las peticiones de los clientes. Las peticiones http se atienden con express, y solo se atiende la petición http del recurso raíz, la cual genera un enlace a la página html del chat con sus ficheros asociados de estilo y script dentro de la carpeta public.
+El back end consta de un servidor `chat_server.js` asíncrono que atiende las peticiones de los clientes. Las peticiones http se atienden con express, y solo se atiende la petición http del recurso raíz, la cual genera un enlace a la página html del chat con sus ficheros asociados de estilo y script dentro de la carpeta public.
 
 Una vez dentro del chat, el server usa únicamente socket.io para atender las peticiones de websockets de ese cliente. Cuando se detecta una nueva conexión, se genera un evento de nueva conexión, y lo mismo para cada desconexión.
 En caso de detectarse un evento de mensaje se busca si el primer caracter en una barra `/`, se devuelve una respuesta de comando solo en el socket del cliente y si no, se envía al resto de usuarios en forma de broadcast.
+
+Del lado del cliente, el script `chat_client.js` abre un socket para comunicarse con el server. Cada mensaje nuevo detectado en el cuadro de mensajes del `chat.html` se envía mediante un socket al server.
 
 ### Front end.
 
