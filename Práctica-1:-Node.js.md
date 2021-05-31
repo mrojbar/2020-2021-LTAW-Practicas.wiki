@@ -5,10 +5,10 @@
 * [Documentación técnica](#DT)
 
 <a name="MU"></a>
-#Manual de usuario.
+## Manual de usuario.
 1. Descargar los ficheros de la carpeta 1.
 
 <a name="DT"></a>
-#Documentación técnica.
+## Documentación técnica.
 
 
