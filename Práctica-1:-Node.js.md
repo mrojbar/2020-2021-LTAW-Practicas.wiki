@@ -6,7 +6,8 @@
 
 <a name="MU"></a>
 ## Manual de usuario.
-1. Descargar los ficheros de la carpeta 1.
+1. Descargar los archivos de la carpeta P1.
+2. Ir a la carpeta descargada y ejecutar el comando `node tienda.js` en la consola.
 
 <a name="DT"></a>
 ## Documentación técnica.
