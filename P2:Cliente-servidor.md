@@ -12,7 +12,7 @@
 
 La página principal contiene información sobre la tienda y se accede pinchando sobre la cabecera superior del título: BACK TO THE FUTURE o pinchando en el título de la barra: Productos. Para ir a la página de cada producto se usa la barra lateral izquierda, pinchando sobre cada una de las 3 imágenes de producto.
 
-Se puede navegar como usuario registrado pinchando sobre el botón de LOGIN de arriba a la derecha. En la página de LOGIN se debe introducir el nombre de un usuario válido. Los usuarios válidos de la base de datos son: ´pdr1010´ y ´billthebest7´. La página saluda al usuario si el login es correcto y este podrá volver a la página principal. El usuario se mantendrá logeado con ese nombre de usuario hasta que pulse el botón de LOGOUT, arriba a la derecha, en cuyo caso se mostrará un mensaje informativo y se podrá volver a la página principal.
+Se puede navegar como usuario registrado pinchando sobre el botón de LOGIN de arriba a la derecha. En la página de LOGIN se debe introducir el nombre de un usuario válido. Los usuarios válidos de la base de datos son: `pdr1010` y `billthebest7`. La página saluda al usuario si el login es correcto y este podrá volver a la página principal. El usuario se mantendrá logeado con ese nombre de usuario hasta que pulse el botón de LOGOUT, arriba a la derecha, en cuyo caso se mostrará un mensaje informativo y se podrá volver a la página principal.
 
 
 
