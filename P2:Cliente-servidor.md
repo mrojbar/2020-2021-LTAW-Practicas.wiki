@@ -29,7 +29,7 @@ A modo de puerta trasera se puede acceder directamente a un JSON generado al vue
 
 El back end consta de un servidor Node.js contenido en el fichero `tienda.js` que atiende las peticiones de los clientes de forma asíncrona mediante los módulos http, fs y url y permanece a la escucha, como en la práctica 1, pero con funcionalidades adicionales:
 
-Para la gestión persistente de los datos se utiliza en el lado del servidor un fichero tienda.json con los datos de los Clientes, los Productos, y los Pedidos. El fichero json se carga en el inicio como un objeto javascript para su posterior lectura y modificación.
+Para la gestión persistente de los datos se utiliza en el lado del servidor un fichero tienda.json con los datos de los Clientes, los Productos, y los Pedidos. El fichero json se carga en el inicio como un objeto javascript para su posterior lectura y modificación. Una vez modificado, se vuelve a convertir a json y se sobreescribe el archivo tienda.json original.
 
 Cada página html de la tienda se carga como una constante para permitir ser devuelta con contenidos generados "al vuelo".
 
@@ -38,8 +38,13 @@ Una vez el servidor se pone a la escucha se atiende a dos tipos de petición seg
 * Si el recurso es un archivo con extensión, se buscará el archivo en la carpeta principal.
 * Si el recurso pedido no se encuentra se devolverá una página 404 en html desde la que se puede volver a la página principal.
 
+Para la gestión de usuarios y carrito se leen las cookies directamente de cada petición y se escriben en la cabecera antes de ser enviada la respuesta al cliente. Para el carrito, cada producto se añade en una cookie el nombre del producto separado por dos puntos`:` de forma que al leer la cookie se guarda la cadena, se parsea en un array separándo cada producto, y se cuentan los repetidos, obteniendo así las cantidades. Estos datos se convierten a json para el menú de checkout y el checkout final.
+Los usuarios usan una cookie individual de usuario que se borra al salir.
+
+Para gestionar la búsqueda de objetos interactiva se utiliza un script en el lado del cliente: `cliente.js`. El script contiene un objeto Ajax, el cual se envía en una petición GET con una cadena de texto al servidor cada vez que el usuario cambia un carácter. El servidor lo recibe, procesa el contenido y devuelve los productos encontrados al script del cliente. Cuando el cliente detecta la respuesta, parsea el contenido y genera un link.
+
 ### Front end.
 
 El front end consta de los archivos html de inicio, de productos, de error, y de funcionalidades especiales de la página como Login, Logout y Checkout. Todos ellos usan la misma hoja de estilo css.
 
-imagen, fuente y estilo necesarios. Todos los html comparten un mismo fichero de estilo.
+Se añaden los archivos de imagen, fuente, json y estilo necesarios. Todos los html comparten un mismo fichero de estilo.
