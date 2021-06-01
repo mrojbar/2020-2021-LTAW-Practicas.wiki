@@ -35,7 +35,7 @@ El servidor `chat_server.js` ahora importa el módulo electron para añadir una 
 Cuando electron está listo se crea una variable para la ventana principal del render con las dimensiones adecuadas. Se permite que la ventana tenga acceso al sistema para que podamos mostrar esa información por la interfaz y se carga la interfaz en la ventana, en este caso es un fichero html de chat específico para el servidor. Se generan los datos de información a mostrar en un array el cual se envía al render de electron.
 Cada vez que se genera un cambio en la interfaz como el número de usuarios o las conexiones y desconexiones, se manda una orden al render de electron.
 
-En el fichero de script `chat_server_script.js` recibimos los datos de información, los cuales se procesan para ser represetnados por el render en el archivo html de la interfaz. Además, si se envía un mensaje de test o un mensaje global desde el html, el script lo manda desde el render al main para que el proceso main lo pueda mandar por el socket.
+En el fichero de script `chat_server_script.js` recibimos los datos de información, los cuales se procesan para ser representados por el render en el archivo html de la interfaz. Además, si se envía un mensaje de test o un mensaje global desde el html, el script lo manda desde el render al main para que el proceso main lo pueda mandar por el socket.
 
 ### Front end.
 
